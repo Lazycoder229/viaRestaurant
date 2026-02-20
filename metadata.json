@@ -1,0 +1,5 @@
+{
+  "name": "Via Restaurant",
+  "description": "A modern, 5-star restaurant in Calapan City, Oriental Mindoro, offering exquisite Filipino and Western cuisine in a cozy ambiance.",
+  "requestFramePermissions": ["geolocation"]
+}
